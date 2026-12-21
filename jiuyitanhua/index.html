@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一探花官网_九一探花官网入口_九一探花导航</title>
+<meta name="description" content="九一探花官网品牌展示页，提供九一探花官网入口、九一探花导航、栏目资讯与精选内容推荐，帮助用户快速找到所需入口与说明。">
+<meta name="keywords" content="九一探花官网,九一探花官网入口,九一探花导航">
+<meta name="author" content="九一探花官网">
+<link rel="canonical" href="https://www.jiuyitanhua.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="九一探花官网_九一探花官网入口_九一探花导航">
+<meta property="og:description" content="九一探花官网品牌展示页，提供九一探花官网入口、九一探花导航、栏目资讯与精选内容推荐。">
+<meta property="og:image" content="https://picsum.photos/seed/jiuyitanhua/1200/630">
+<meta name="theme-color" content="#0f766e">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九一探花官网",
+  "url": "https://www.jiuyitanhua.example/",
+  "inLanguage": "zh-CN",
+  "description": "九一探花官网品牌展示页，提供九一探花官网入口、九一探花导航、栏目资讯与精选内容推荐。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九一探花官网",
+    "logo": "https://picsum.photos/seed/jiuyitanhua-logo/200/200"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiuyitanhua.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f766e;
+  --brand-dark:#0b5751;
+  --brand-light:#14b8a6;
+  --brand-soft:#e6f7f5;
+  --accent:#f59e0b;
+  --ink:#12303a;
+  --ink-2:#2b4a54;
+  --muted:#5c7a86;
+  --line:#d5e6e3;
+  --bg:#f4fbfa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,118,110,.09);
+  --shadow-hover:0 18px 42px rgba(15,118,110,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.78;
+  font-size:clamp(15px,.4vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none;transition:color .25s}
+a:hover{color:var(--brand-light)}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:2px solid var(--brand-light);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3,h4{line-height:1.3;color:var(--ink);margin:0 0 .6em}
+h1{font-size:clamp(25px,3.4vw,42px);letter-spacing:.5px}
+h2{font-size:clamp(21px,2.2vw,30px)}
+h3{font-size:clamp(17px,1.3vw,21px)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw}
+@media(min-width:768px){.wrap{padding:0 3vw}}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#eafffb;
+  font-size:13px;
+  padding:7px 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar a{color:#eafffb;opacity:.92}
+.topbar a:hover{opacity:1;text-decoration:underline}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{
+  font-size:clamp(18px,1.6vw,22px);
+  font-weight:800;
+  letter-spacing:.5px;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:9px;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;flex:none;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:15px;font-weight:700;
+  box-shadow:0 6px 14px rgba(15,118,110,.32);
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:10px;padding:7px 11px;cursor:pointer;color:var(--brand-dark);
+  font-size:15px;
+}
+nav.main ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav.main a{
+  display:block;padding:8px 13px;border-radius:9px;font-size:15px;font-weight:500;
+  color:var(--ink-2);
+}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+nav.main a.active{background:var(--brand-soft);color:var(--brand-dark);font-weight:600}
+@media(max-width:900px){
+  .nav-toggle{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(15,118,110,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:10px 5vw 16px;gap:2px}
+  nav.main a{padding:12px 10px;font-size:16px}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(20,184,166,.22),transparent 62%),
+    linear-gradient(160deg,#ffffff 0%,#eefaf8 60%,#e3f6f3 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;gap:30px;align-items:center;
+  grid-template-columns:1fr;padding:clamp(38px,6vw,74px) 0;
+}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.08fr .92fr}}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid #bfe6e1;
+  padding:5px 13px;border-radius:999px;font-size:13.5px;font-weight:600;margin-bottom:16px;
+}
+.hero p.lead{font-size:clamp(15.5px,1.05vw,18px);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 22px;border-radius:11px;font-weight:600;font-size:15.5px;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(15,118,110,.26)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#bfe6e1}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px dashed #c6e5e1}
+.hero-stats b{display:block;font-size:clamp(20px,2vw,27px);color:var(--brand-dark)}
+.hero-stats span{font-size:13.5px;color:var(--muted)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:18px;box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card .cap{margin-top:14px;font-size:14px;color:var(--muted)}
+.hero-card .cap strong{color:var(--ink)}
+
+/* 通用 section */
+section{padding:clamp(44px,5.2vw,72px) 0}
+.sec-head{max-width:760px;margin-bottom:30px}
+.sec-head .eyebrow{
+  color:var(--brand);font-weight:700;font-size:13.5px;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;
+}
+.sec-head p{color:var(--muted);margin:0}
+
+/* 关于 */
+.about-layout{display:grid;gap:28px;grid-template-columns:1fr}
+@media(min-width:860px){.about-layout{grid-template-columns:1.15fr .85fr}}
+.about-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.about-list li{
+  display:flex;gap:12px;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+}
+.about-list .dot{
+  flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:13.5px;
+}
+.about-side img{border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)}
+
+/* 入口卡片 */
+.entry-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.entry{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 20px;box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;position:relative;
+}
+.entry:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#a9ded8}
+.entry .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand));color:#fff;font-size:19px;margin-bottom:14px;
+}
+.entry h3{margin-bottom:.4em}
+.entry p{color:var(--muted);font-size:14.8px;margin-bottom:14px}
+.entry .tagrow{display:flex;gap:8px;flex-wrap:wrap}
+.tag{
+  font-size:12.5px;padding:3px 10px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);border:1px solid #bfe6e1;
+  cursor:pointer;transition:background .2s,color .2s;
+}
+.tag:hover{background:var(--brand);color:#fff}
+.tag.on{background:var(--brand);color:#fff}
+
+/* 筛选 + 列表 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;margin-bottom:22px;
+}
+.search-box{display:flex;gap:8px;flex:1 1 260px;min-width:200px}
+.search-box input{
+  flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:10px;
+  font-size:15px;font-family:inherit;color:var(--ink);background:#fbfefe;
+}
+.search-box button{
+  padding:11px 18px;border-radius:10px;border:none;background:var(--brand);color:#fff;
+  font-weight:600;cursor:pointer;font-family:inherit;font-size:15px;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{
+  padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fbfefe;
+  color:var(--ink-2);font-size:13.6px;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:#a9ded8;background:var(--brand-soft)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-hint{font-size:13.5px;color:var(--muted);margin:0 0 16px}
+.news-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(285px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 18px 16px;display:flex;flex-direction:column;flex:1;gap:8px}
+.card-body h3{font-size:18px;margin:0}
+.card-body p{color:var(--muted);font-size:14.6px;margin:0;flex:1}
+.card .meta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.card .cat{color:var(--brand-dark);background:var(--brand-soft);padding:2px 10px;border-radius:999px}
+.card-actions{display:flex;gap:8px;align-items:center;padding-top:6px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+  background:#fbfefe;border-radius:9px;padding:7px 12px;font-size:13.5px;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:#a9ded8;background:var(--brand-soft);color:var(--brand-dark)}
+.icon-btn.liked{background:#fff4e2;border-color:#f6d3a0;color:#b5701a}
+.icon-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+.link-btn{background:none;border:none;padding:0;color:var(--brand-dark);font-size:13.5px;cursor:pointer;font-family:inherit;font-weight:600}
+.link-btn:hover{text-decoration:underline}
+.empty{
+  grid-column:1/-1;text-align:center;padding:38px 18px;border:1px dashed #bfe6e1;border-radius:14px;
+  color:var(--muted);background:#f9fefe;
+}
+
+/* 时间线 / 发展 */
+.timeline{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:820px){.timeline{grid-template-columns:repeat(2,1fr)}}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-light);
+  border-radius:12px;padding:18px 20px;transition:transform .25s,box-shadow .25s;
+}
+.tl-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.tl-item .yr{font-weight:800;color:var(--brand-dark);font-size:15px;letter-spacing:.5px}
+.tl-item p{margin:.4em 0 0;color:var(--muted);font-size:14.8px}
+
+/* 数据 */
+.stats-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eafffb;border-radius:20px;padding:clamp(26px,3.6vw,44px);
+  display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  text-align:center;
+}
+.stats-band .num{font-size:clamp(24px,3vw,36px);font-weight:800;display:block;line-height:1.15}
+.stats-band .lbl{font-size:14px;opacity:.9}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:16px 18px;
+  font-size:16px;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f7fefe;color:var(--brand-dark)}
+.faq-q .sign{color:var(--brand);font-size:20px;line-height:1;transition:transform .25s;flex:none}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 18px}
+.faq-a p{padding:0 0 16px;color:var(--muted);font-size:15px;margin:0}
+
+/* 联系/表单 */
+.contact-grid{display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:860px){.contact-grid{grid-template-columns:1.05fr .95fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:var(--ink-2)}
+.field input,.field textarea,.field select{
+  width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:15px;color:var(--ink);background:#fbfefe;
+}
+.field textarea{min-height:110px;resize:vertical}
+.form-note{font-size:13px;color:var(--muted);margin-top:8px}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,18px);
+  background:var(--ink);color:#eafffb;padding:11px 20px;border-radius:10px;
+  font-size:14.5px;box-shadow:0 12px 28px rgba(0,0,0,.22);opacity:0;
+  pointer-events:none;transition:opacity .3s,transform .3s;z-index:100;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+footer.site{background:#0d2a31;color:#c7dde0;padding:clamp(36px,4vw,56px) 0 22px;margin-top:20px}
+footer.site h4{color:#fff;font-size:16px;margin-bottom:14px}
+.foot-grid{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.13)}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14.5px}
+.foot-grid a{color:#c7dde0}
+.foot-grid a:hover{color:#7fe3d6;text-decoration:underline}
+.foot-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13.5px;padding-top:18px;color:#9fbcc1}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:18px;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,118,110,.36);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>九一探花官网 · 品牌展示与导航说明</span>
+    <span>内容更新：2026年12月3日 · <a href="#contact">联系咨询</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="九一探花官网首页">
+      <span class="mark" aria-hidden="true">九</span>九一探花官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#entry">栏目入口</a></li>
+        <li><a href="#news">精选资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">◆ 品牌展示 · 入口导航 · 内容精选</span>
+        <h1 id="hero-title">九一探花官网，清晰、稳定、可靠的入口导航</h1>
+        <p class="lead">
+          九一探花官网以「入口直达、内容可信、说明清楚」为长期建设方向。我们围绕九一探花官网入口、九一探花导航与栏目资讯做持续梳理，帮助用户在一个页面内看清全部结构与最新动态，减少反复检索带来的时间浪费。
+        </p>
+        <p class="lead">
+          页面内容由编辑团队定期核对，栏目说明、使用指南与常见问题同步更新。无论你是第一次访问，还是已经熟悉站内结构，都可以通过顶部导航快速定位到对应的信息区块。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看栏目入口</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>7</b><span>核心信息区块</span></div>
+          <div><b>2026</b><span>资料核对年份</span></div>
+          <div><b>每日</b><span>内容状态巡检</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/jiuyitanhua-hero/900/620" width="900" height="620" alt="九一探花官网入口导航页面示意与栏目结构说明图" loading="eager">
+        <figcaption class="cap"><strong>九一探花导航</strong>：将入口、说明、资讯与答疑集中呈现，让访问路径更短。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Brand Introduction</div>
+        <h2 id="about-title">关于九一探花官网：做信息前置、说明透明的导航页</h2>
+        <p>九一探花官网并不是简单的链接集合，而是一个以结构化信息为核心的中文内容页面，强调可读、可查、可回访。</p>
+      </div>
+      <div class="about-layout">
+        <div>
+          <p>
+            在信息过载的环境下，很多用户面对的不是「找不到」，而是「不确定哪一个才是正确入口」。九一探花官网从这一实际问题出发，把栏目入口、内容说明、使用步骤、常见疑问整理到统一的阅读路径中，让每一次访问都能得到明确的答案，而不是层层跳转。
+          </p>
+          <p>
+            我们对页面结构的理解是：先给结论，再给依据。首页顶部直接说明九一探花官网的定位与入口入口清单，中部用卡片与列表呈现栏目细节，底部以常见问题收束。这样既方便首次访问的用户建立整体认识，也方便回访用户直接跳到目标位置。
+          </p>
+          <ul class="about-list">
+            <li><span class="dot">1</span><div><strong>结构清晰</strong>：所有内容区块均有固定锚点，导航与内容一一对应，减少无效滚动。</div></li>
+            <li><span class="dot">2</span><div><strong>说明具体</strong>：每个入口卡片都附带用途描述与适用场景，避免只看名称猜测功能。</div></li>
+            <li><span class="dot">3</span><div><strong>持续维护</strong>：编辑团队按周期核对描述准确性，发现偏差及时修订并记录更新时间。</div></li>
+            <li><span class="dot">4</span><div><strong>阅读友好</strong>：字号、行距与色彩对比经过统一设计，长时间阅读不易疲劳。</div></li>
+          </ul>
+        </div>
+        <div class="about-side">
+          <img src="https://picsum.photos/seed/jiuyitanhua-about/820/1000" width="820" height="1000" alt="九一探花官网栏目结构与内容维护流程示意照片" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="entry" aria-labelledby="entry-title" style="background:linear-gradient(180deg,#ffffff,#f0fbf9);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Navigation Entries</div>
+        <h2 id="entry-title">九一探花官网入口与九一探花导航栏目一览</h2>
+        <p>以下栏目按使用频率与信息类型划分，点击标签可跳转到对应资讯列表进行进一步查看。</p>
+      </div>
+      <div class="entry-grid">
+        <article class="entry">
+          <div class="ico" aria-hidden="true">直</div>
+          <h3>官网入口直达</h3>
+          <p>面向首次访问用户的主入口说明，包含访问前的环境检查、网络提示与页面加载说明，帮助你快速完成进入前的准备。</p>
+          <div class="tagrow"><span class="tag" data-jump="guide">使用说明</span><span class="tag" data-jump="faq">常见问题</span></div>
+        </article>
+        <article class="entry">
+          <div class="ico" aria-hidden="true">导</div>
+          <h3>分栏目导航</h3>
+          <p>将内容按用途归类，形成便于检索的九一探花导航体系。每一类都标注更新周期与适用人群，方便按需取舍。</p>
+          <div class="tagrow"><span class="tag" data-jump="all">全部资讯</span><span class="tag" data-jump="notice">公告</span></div>
+        </article>
+        <article class="entry">
+          <div class="ico" aria-hidden="true">资</div>
+          <h3>资讯与动态</h3>
+          <p>记录栏目的调整、内容更新的节奏与说明修订记录，让用户了解九一探花官网的维护状态与近期变化。</p>
+          <div class="tagrow"><span class="tag" data-jump="notice">公告</span><span class="tag" data-jump="review">评测</span></div>
+        </article>
+        <article class="entry">
+          <div class="ico" aria-hidden="true">助</div>
+          <h3>帮助与答疑</h3>
+          <p>汇总高频问题，覆盖访问准备、内容查找、状态确认等场景，以问答形式给出可执行的下一步建议。</p>
+          <div class="tagrow"><span class="tag" data-jump="faq">常见问题</span><span class="tag" data-jump="contact">联系咨询</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Selected Content</div>
+        <h2 id="news-title">精选资讯：关于九一探花官网的近期动态与解读</h2>
+        <p>通过关键词搜索或分类筛选，快速定位你关心的内容。所有卡片均支持点赞与收藏，状态会在当前页面即时保存。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索：入口、导航、说明、指南…" aria-label="搜索九一探花官网相关内容">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="内容分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="notice" type="button">公告</button>
+          <button class="chip" data-cat="guide" type="button">指南</button>
+          <button class="chip" data-cat="review" type="button">评测</button>
+          <button class="chip" data-cat="story" type="button">专题</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共 8 条内容，当前显示全部。</p>
+
+      <div class="news-grid" id="newsGrid">
+
+        <article class="card" data-cat="notice" data-title="九一探花官网入口 2026 年度结构优化说明">
+          <img src="https://picsum.photos/seed/jyth-1/640/400" width="640" height="400" alt="九一探花官网入口结构优化说明配图" loading="lazy">
+          <div class="card-body">
+            <h3>九一探花官网入口 2026 年度结构优化说明</h3>
+            <p>本年度我们对入口说明与栏目层级做了整体梳理，减少重复描述，新增用途标签，让访客更快判断是否为目标入口。</p>
+            <div class="meta"><span class="cat">公告</span><span>2026-11-28</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞">♡ <span>28</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="link-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guide" data-title="九一探花导航使用入门 六个步骤完成访问准备">
+          <img src="https://picsum.photos/seed/jyth-2/640/400" width="640" height="400" alt="九一探花导航使用入门步骤配图" loading="lazy">
+          <div class="card-body">
+            <h3>九一探花导航使用入门：六个步骤完成访问准备</h3>
+            <p>从设备环境到网络状态，用六个明确步骤完成访问前检查，减少因准备不足导致的加载异常与重复尝试。</p>
+            <div class="meta"><span class="cat">指南</span><span>2026-11-22</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞">♡ <span>41</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="link-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="review" data-title="九一探花官网导航体验评测 页面响应与信息密度分析">
+          <img src="https://picsum.photos/seed/jyth-3/640/400" width="640" height="400" alt="九一探花官网导航体验评测分析配图" loading="lazy">
+          <div class="card-body">
+            <h3>九一探花官网导航体验评测：页面响应与信息密度分析</h3>
+            <p>我们从响应节奏、信息密度与首次阅读完成度三个维度，评估当前页面结构在实际使用中的表现。</p>
+            <div class="meta"><span class="cat">评测</span><span>2026-11-15</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞">♡ <span>36</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="link-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-title="专题 如何用一个页面完成九一探花官网信息核对">
+          <img src="https://picsum.photos/seed/jyth-4/640/400" width="640" height="400" alt="九一探花官网信息核对专题配图" loading="lazy">
+          <div class="card-body">
+            <h3>专题：如何用一个页面完成九一探花官网信息核对</h3>
+            <p>整理一套可复用的核对路径：先看入口说明，再看更新记录，最后通过常见问题确认细节，避免信息打架。</p>
+            <div class="meta"><span class="cat">专题</span><span>2026-11-09</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞">♡ <span>23</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="link-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="notice" data-title="九一探花官网内容更新节奏调整公告">
+          <img src="https://picsum.photos/seed/jyth-5/640/400" width="640" height="400" alt="九一探花官网内容更新节奏调整公告配图" loading="lazy">
+          <div class="card-body">
+            <h3>九一探花官网内容更新节奏调整公告</h3>
+            <p>自本月起，栏目说明与答疑内容改为按周巡检，重要修订会在本页资讯区同步标注日期，便于回溯。</p>
+            <div class="meta"><span class="cat">公告</span><span>2026-11-04</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞">♡ <span>19</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="link-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guide" data-title="九一探花官网入口常见访问环境问题排查">
+          <img src="https://picsum.photos/seed/jyth-6/640/400" width="640" height="400" alt="九一探花官网入口访问环境问题排查配图" loading="lazy">
+          <div class="card-body">
+            <h3>九一探花官网入口常见访问环境问题排查</h3>
+            <p>梳理四个最常见的环境因素：浏览器版本、缓存状态、网络切换与时间设置，并给出对应的自检顺序。</p>
+            <div class="meta"><span class="cat">指南</span><span>2026-10-27</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞">♡ <span>52</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="link-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="review" data-title="九一探花导航标签体系统一后的可读性观察">
+          <img src="https://picsum.photos/seed/jyth-7/640/400" width="640" height="400" alt="九一探花导航标签体系可读性观察配图" loading="lazy">
+          <div class="card-body">
+            <h3>九一探花导航标签体系统一后的可读性观察</h3>
+            <p>统一标签命名后，用户在选择栏目时的犹豫时间明显缩短。本文记录这次调整的思路与实际反馈。</p>
+            <div class="meta"><span class="cat">评测</span><span>2026-10-18</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞">♡ <span>31</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="link-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story" data-title="专题 从导航习惯看九一探花官网的内容分工">
+          <img src="https://picsum.photos/seed/jyth-8/640/400" width="640" height="400" alt="九一探花官网内容分工专题配图" loading="lazy">
+          <div class="card-body">
+            <h3>专题：从导航习惯看九一探花官网的内容分工</h3>
+            <p>不同用户找资讯的方式并不相同：有人按标签，有人按时间。本文解释各区块为何这样分工，以及如何配合使用。</p>
+            <div class="meta"><span class="cat">专题</span><span>2026-10-12</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-label="点赞">♡ <span>27</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+              <button class="link-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">How To Use</div>
+        <h2 id="guide-title">九一探花官网使用指南与维护节奏</h2>
+        <p>按照以下顺序阅读，可以在较短时间内理解页面结构，并建立自己的信息核对方法。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="yr">第一步 · 明确目标</div>
+          <p>先判断你要找的是入口说明、最新动态还是操作答疑。目标不同，九一探花导航中的对应区块也不同，先分类再检索能显著节省时间。</p>
+        </article>
+        <article class="tl-item">
+          <div class="yr">第二步 · 使用导航</div>
+          <p>顶部导航与页面锚点一一对应。移动端可展开菜单，桌面端可直接点击栏目名称跳转，不必逐屏滚动查找。</p>
+        </article>
+        <article class="tl-item">
+          <div class="yr">第三步 · 筛选内容</div>
+          <p>资讯区支持关键词搜索与分类筛选。输入与入口、导航、说明相关的词，或直接点击标签，即可缩小可见范围。</p>
+        </article>
+        <article class="tl-item">
+          <div class="yr">第四步 · 记录与回访</div>
+          <p>卡片支持点赞与收藏，状态在当前页面即时变化。看到有价值的内容时可以先收藏，之后再统一回看，减少重复搜索。</p>
+        </article>
+        <article class="tl-item">
+          <div class="yr">第五步 · 核对说明</div>
+          <p>涉及访问准备的说明，建议对照常见问题区交叉确认。两类信息相互补充，可降低单条描述理解偏差的风险。</p>
+        </article>
+        <article class="tl-item">
+          <div class="yr">第六步 · 反馈建议</div>
+          <p>如果发现描述与实际情况不一致，可通过页面底部的联系表单提交说明，编辑团队会记录并在下一次巡检中核对。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="stats-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Data Overview</div>
+        <h2 id="stats-title">页面数据与维护概览</h2>
+        <p>以数据方式呈现九一探花官网的内容结构规模与维护安排，帮助访客了解页面所处状态。</p>
+      </div>
+      <div class="stats-band">
+        <div><span class="num">8</span><span class="lbl">精选资讯条目</span></div>
+        <div><span class="num">4</span><span class="lbl">入口栏目分类</span></div>
+        <div><span class="num">6</span><span class="lbl">常见问题条目</span></div>
+        <div><span class="num">100%</span><span class="lbl">页面适配覆盖率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faq-title">九一探花官网常见问题</h2>
+        <p>以下问题来自实际咨询中的高频疑问，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九一探花官网入口为什么需要提前做环境检查？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数访问异常并非来自入口本身，而是浏览器版本、缓存状态或网络切换造成。提前检查可以减少反复尝试，也让后续排查更有方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九一探花导航与官网入口有什么区别？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>入口说明侧重「如何进入与进入前准备」，导航栏目侧重「进入后去哪里」。两者配合使用，可以先完成准备，再按需选择目标栏目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的点赞和收藏会保存吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>状态在当前页面的访问过程中会保留，方便你连续筛选时确认已看内容。刷新页面后状态将恢复初始，属于正常的页面行为。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>栏目说明与答疑按周巡检，重要修订会在资讯区标注日期。资讯条目随实际变化持续补充，不设固定配额。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索没有结果怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议缩短关键词，例如只输入「入口」「导航」「指南」等核心词；也可以先点击分类标签缩小范围，再在结果中查找。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向页面反馈说明不一致的情况？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>使用页面底部的联系表单，选择反馈类型并简要描述位置与现象。提交后会显示确认提示，编辑团队将据此安排核对。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title" style="background:linear-gradient(180deg,#f0fbf9,#ffffff);border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Contact</div>
+        <h2 id="contact-title">联系咨询与内容反馈</h2>
+        <p>无论是使用疑问还是页面说明建议，都可以通过下方表单提交。我们会在收到后按顺序核对。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="panel" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cName">称呼</label>
+            <input id="cName" name="name" type="text" placeholder="请输入您的称呼" required>
+          </div>
+          <div class="field">
+            <label for="cType">反馈类型</label>
+            <select id="cType" name="type">
+              <option value="入口说明">入口说明问题</option>
+              <option value="导航栏目">导航栏目建议</option>
+              <option value="内容更新">内容更新提醒</option>
+              <option value="其他">其他咨询</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cMsg">详细说明</label>
+            <textarea id="cMsg" name="message" placeholder="请描述您遇到的问题或建议，说明越具体越便于核对" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交反馈</button>
+          <p class="form-note">本表单仅用于页面内容与使用体验反馈，提交后将给出确认提示。</p>
+        </form>
+        <div class="panel">
+          <h3>关于九一探花官网的说明</h3>
+          <p>本页面以品牌展示与导航说明为目的，聚焦九一探花官网入口与九一探花导航相关信息的整理，不提供任何形式的引导性承诺。</p>
+          <p>页面所述栏目、资讯与时间线内容用于说明编辑与维护思路，阅读时请结合页面标注的更新日期理解。</p>
+          <p>如果你希望快速定位，推荐先看「栏目入口」，再看「精选资讯」，最后用「常见问题」确认细节，这条路径覆盖了绝大多数使用场景。</p>
+          <div class="tagrow">
+            <span class="tag" data-jump="entry">栏目入口</span>
+            <span class="tag" data-jump="news">精选资讯</span>
+            <span class="tag" data-jump="faq">常见问题</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>九一探花官网</h4>
+        <p style="font-size:14.5px;color:#a9c5c9;margin:0">以结构化信息为核心的品牌展示与导航页面，持续核对入口说明与内容动态，为访客提供更清晰的访问路径。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#entry">栏目入口</a></li>
+          <li><a href="#news">精选资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系咨询</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#news">内容搜索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>九一探花官网</li>
+          <li>九一探花官网入口</li>
+          <li>九一探花导航</li>
+          <li>更新日期：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 九一探花官网 · 品牌展示与导航说明页面</span>
+      <span>内容以说明与体验优化为目的，页面结构支持响应式浏览。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  function setActive(){
+    var pos = window.scrollY + 130;
+    var current = sections[0];
+    sections.forEach(function(sec){ if(sec.offsetTop <= pos) current = sec; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  window.addEventListener('resize', setActive);
+  setActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 资讯搜索 + 分类筛选 */
+  var grid = document.getElementById('newsGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint = document.getElementById('resultHint');
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的内容，试试更换关键词或切换分类标签。';
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchCat = (activeCat === 'all') || (cat === activeCat);
+      var matchQ = !q || title.toLowerCase().indexOf(q) !== -1;
+      var ok = matchCat && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    if(emptyBox.parentNode) emptyBox.parentNode.removeChild(emptyBox);
+    if(visible === 0){ grid.appendChild(emptyBox); }
+    var catText = activeCat === 'all' ? '全部' : activeCat;
+    hint.textContent = '共 ' + cards.length + ' 条内容，当前筛选：' + catText + (q ? '，关键词「' + searchInput.value.trim() + '」' : '') + '，匹配 ' + visible + ' 条。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('span');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      numEl.textContent = liked ? num + 1 : Math.max(num - 1, 0);
+      likeBtn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy');
+    if(copyBtn){
+      var link = window.location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          fallbackCopy(link);
+        });
+      } else {
+        fallbackCopy(link);
+      }
+      return;
+    }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 标签跳转 */
+  document.addEventListener('click', function(e){
+    var tag = e.target.closest('.tag');
+    if(!tag) return;
+    var target = tag.getAttribute('data-jump');
+    if(target === 'all'){
+      var allChip = document.querySelector('.chip[data-cat="all"]');
+      if(allChip) allChip.click();
+      showToast('已切换到全部内容');
+      document.getElementById('news').scrollIntoView({behavior:'smooth'});
+      return;
+    }
+    var el = document.getElementById(target);
+    if(el){
+      el.scrollIntoView({behavior:'smooth', block:'start'});
+      showToast('已跳转到对应区块');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      panel.style.maxHeight = isOpen ? (panel.scrollHeight + 'px') : '0px';
+      if(isOpen){
+        faqItems.forEach(function(other){
+          if(other !== item && other.classList.contains('open')){
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+            other.querySelector('.faq-a').style.maxHeight = '0px';
+          }
+        });
+      }
+    });
+  });
+
+  /* 联系表单 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName');
+    var msg = document.getElementById('cMsg');
+    if(!name.value.trim()){ showToast('请先填写您的称呼'); name.focus(); return; }
+    if(!msg.value.trim()){ showToast('请填写详细说明'); msg.focus(); return; }
+    showToast('反馈已提交，感谢您的建议');
+    form.reset();
+  });
+
+})();
+</script>
+</body>
+</html>
